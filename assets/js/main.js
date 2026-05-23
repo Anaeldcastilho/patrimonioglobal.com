@@ -5,6 +5,30 @@
    Scripts compartilhados por todas as páginas.
    ───────────────────────────────────────────────────────── */
 
+/* ── Transição suave entre páginas (fade out → fade in via CSS) ── */
+(function () {
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a[href]');
+    if (!link) return;
+
+    var href = link.getAttribute('href');
+
+    /* Só para links internos .html (não âncoras, não externos) */
+    if (
+      href &&
+      href.indexOf('.html') !== -1 &&
+      href.indexOf('http') === -1 &&
+      href.indexOf('//') === -1
+    ) {
+      e.preventDefault();
+      document.body.classList.add('is-leaving');
+      setTimeout(function () {
+        window.location.href = href;
+      }, 220);
+    }
+  });
+})();
+
 /* ── Ano dinâmico no footer ── */
 (function () {
   var yearEl = document.getElementById('year');
