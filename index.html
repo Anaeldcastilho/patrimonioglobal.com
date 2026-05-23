@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PatrimônioGlobal — Educação sobre Real Estate: FIIs, REITs, imóveis e mercado imobiliário global." />
+  <title>PatrimônioGlobal — Real Estate &amp; Patrimônio Imobiliário</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link rel="stylesheet" href="assets/css/reset.css" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/global.css" />
+</head>
+<body>
+
+  <!-- Pular para conteúdo (WCAG 2.2) -->
+  <a class="skip-link" href="#main">Ir ao conteúdo principal</a>
+
+  <!-- ═══════════════════════════════════════
+       NAVEGAÇÃO — âncoras para scroll suave
+       ═══════════════════════════════════════ -->
+  <header>
+    <nav class="nav" aria-label="Navegação principal">
+      <div class="container nav__inner">
+        <a href="#inicio" class="nav__logo">Patrimônio<span>Global</span></a>
+
+        <button
+          class="nav__toggle"
+          id="nav-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+
+        <ul class="nav__links" id="nav-links" role="list">
+          <li><a href="#inicio"       class="nav__link nav__link--active">Início</a></li>
+          <li><a href="#aprenda"      class="nav__link">Aprenda</a></li>
+          <li><a href="#mercado"      class="nav__link">Mercado</a></li>
+          <li><a href="#ferramentas"  class="nav__link">Ferramentas</a></li>
+          <li><a href="#glossario"    class="nav__link">Glossário</a></li>
+          <li><a href="#sobre"        class="nav__link">Sobre</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ═══════════════════════════════════════
+         #INICIO — Hero
+         ═══════════════════════════════════════ -->
+    <section id="inicio" class="hero">
+      <div class="container">
+        <p class="text-gold text-upper mb-4" style="font-size: var(--fs-sm); font-weight: var(--fw-semibold);">
+          Mercado Imobiliário Global
+        </p>
+        <h1 class="mb-6" style="max-width: 760px;">
+          O ativo mais sólido do planeta,<br />
+          <em style="font-style: italic; color: var(--color-gold);">agora ao seu alcance.</em>
+        </h1>
+        <div class="divider"></div>
+        <p class="mb-8" style="max-width: 560px; font-size: var(--fs-md); color: var(--color-gray-100);">
+          Do <abbr title="Fundo de Investimento Imobiliário">FII</abbr> à cota de
+          <abbr title="Real Estate Investment Trust">REIT</abbr> americano — entenda como o
+          Real Estate funciona, compare ativos, calcule rendimentos e construa patrimônio
+          imobiliário com inteligência e visão global.
+        </p>
+        <div style="display: flex; gap: var(--space-4); flex-wrap: wrap;">
+          <a href="#aprenda"      class="btn btn--primary">Começar a aprender</a>
+          <a href="#ferramentas"  class="btn btn--outline">Ver ferramentas</a>
+        </div>
+
+        <!-- Seta para baixo -->
+        <div style="margin-top: var(--space-20); text-align: left;">
+          <a
+            href="#aprenda"
+            aria-label="Rolar para a próxima seção"
+            style="
+              display: inline-flex;
+              flex-direction: column;
+              align-items: center;
+              gap: var(--space-2);
+              color: var(--color-gray-500);
+              font-size: var(--fs-xs);
+              letter-spacing: 0.1em;
+              text-transform: uppercase;
+              transition: color var(--transition-fast);
+            "
+          >
+            <span>Explore</span>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"
+                 style="animation: bounce 2s ease-in-out infinite;">
+              <path d="M5 7l5 5 5-5" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Números de impacto (entre hero e aprenda) -->
+    <section aria-label="Mercado em números" style="
+      padding-block: var(--space-16);
+      background-color: rgba(17, 34, 64, 0.5);
+      border-top: 1px solid rgba(201,168,76,0.1);
+      border-bottom: 1px solid rgba(201,168,76,0.1);
+    ">
+      <div class="container">
+        <div class="stat-grid">
+          <div class="stat-item">
+            <span class="stat-item__number">
+              <data value="400">400<strong style="color:var(--color-gold-light);font-size:var(--fs-xl);">+</strong></data>
+            </span>
+            <span class="stat-item__label">FIIs listados<br/>na B3</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-item__number">
+              <data value="3700000000000">US$ 3,7 <strong style="color:var(--color-gold-light);font-size:var(--fs-xl);">tri</strong></data>
+            </span>
+            <span class="stat-item__label">market cap global<br/>de REITs</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-item__number">
+              <data value="326000000000">R$ 326 <strong style="color:var(--color-gold-light);font-size:var(--fs-xl);">bi</strong></data>
+            </span>
+            <span class="stat-item__label">patrimônio líquido<br/>dos FIIs brasileiros</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         #APRENDA — Trilhas e artigos
+         ═══════════════════════════════════════ -->
+    <section id="aprenda" class="section">
+      <div class="container">
+
+        <div class="mb-12">
+          <p class="text-gold text-upper mb-4" style="font-size:var(--fs-sm);font-weight:var(--fw-semibold);">
+            Educação em Real Estate
+          </p>
+          <h2 class="mb-4">Aprenda</h2>
+          <div class="divider"></div>
+          <p style="max-width:620px;font-size:var(--fs-md);">
+            Trilhas do mercado imobiliário para todos os perfis — do investidor que nunca
+            ouviu falar de FII até quem quer analisar REITs com critérios profissionais.
+          </p>
+        </div>
+
+        <!-- Trilhas -->
+        <h3 class="mb-6" style="font-size:var(--fs-xl);color:var(--color-gray-300);font-weight:var(--fw-medium);">
+          Trilhas de aprendizado
+        </h3>
+        <div class="grid-2 mb-12" style="gap:var(--space-6);">
+
+          <article class="card">
+            <p class="card__label">Iniciante</p>
+            <h4 class="card__title">O que é Real Estate?</h4>
+            <p class="card__body">
+              Introdução ao mercado imobiliário como classe de ativo. O que é um
+              fundo imobiliário, como ele distribui renda e a diferença entre comprar
+              um imóvel físico e comprar cotas de um FII.
+            </p>
+            <ul style="margin-top:var(--space-4);display:flex;flex-direction:column;gap:var(--space-2);">
+              <li style="font-size:var(--fs-xs);color:var(--color-gray-300);display:flex;gap:var(--space-2);align-items:baseline;">
+                <span style="color:var(--color-gold);">→</span> Como os imóveis geram renda passiva
+              </li>
+              <li style="font-size:var(--fs-xs);color:var(--color-gray-300);display:flex;gap:var(--space-2);align-items:baseline;">
+                <span style="color:var(--color-gold);">→</span> O que é um FII e como ele funciona na B3
+              </li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <p class="card__label">Intermediário</p>
+            <h4 class="card__title">Analisando FIIs</h4>
+            <p class="card__body">
+              Como avaliar um fundo imobiliário com critérios objetivos: Dividend Yield,
+              P/VP, vacância, área bruta locável e qualidade dos inquilinos.
+            </p>
+            <ul style="margin-top:var(--space-4);display:flex;flex-direction:column;gap:var(--space-2);">
+              <li style="font-size:var(--fs-xs);color:var(--color-gray-300);display:flex;gap:var(--space-2);align-items:baseline;">
+                <span style="color:var(--color-gold);">→</span> <abbr title="Dividend Yield">DY</abbr>: o que é um yield atraente por segmento
+              </li>
+              <li style="font-size:var(--fs-xs);color:var(--color-gray-300);display:flex;gap:var(--space-2);align-items:baseline;">
+                <span style="color:var(--color-gold);">→</span> <abbr title="Preço sobre Valor Patrimonial">P/VP</abbr>: comprar abaixo de 1 é sempre bom?
+              </li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <p class="card__label">Avançado</p>
+            <h4 class="card__title">REITs e o mercado global</h4>
+            <p class="card__body">
+              Como os REITs americanos funcionam, os setores que existem (data centers,
+              saúde, torres de celular) e como acessá-los a partir do Brasil.
+            </p>
+            <ul style="margin-top:var(--space-4);display:flex;flex-direction:column;gap:var(--space-2);">
+              <li style="font-size:var(--fs-xs);color:var(--color-gray-300);display:flex;gap:var(--space-2);align-items:baseline;">
+                <span style="color:var(--color-gold);">→</span> REIT vs. FII: estrutura, tributação e liquidez
+              </li>
+              <li style="font-size:var(--fs-xs);color:var(--color-gray-300);display:flex;gap:var(--space-2);align-items:baseline;">
+                <span style="color:var(--color-gold);">→</span> Prologis, Equinix, Realty Income: destaques
+              </li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <p class="card__label">Especial</p>
+            <h4 class="card__title">Análise de imóvel físico</h4>
+            <p class="card__body">
+              Métricas profissionais: cap rate,
+              <abbr title="Net Operating Income">NOI</abbr>,
+              <abbr title="Loan to Value">LTV</abbr> e fluxo de caixa.
+              Como diferenciar um bom negócio de um rendimento superficialmente atrativo.
+            </p>
+            <ul style="margin-top:var(--space-4);display:flex;flex-direction:column;gap:var(--space-2);">
+              <li style="font-size:var(--fs-xs);color:var(--color-gray-300);display:flex;gap:var(--space-2);align-items:baseline;">
+                <span style="color:var(--color-gold);">→</span> Cap Rate e como calculá-lo corretamente
+              </li>
+              <li style="font-size:var(--fs-xs);color:var(--color-gray-300);display:flex;gap:var(--space-2);align-items:baseline;">
+                <span style="color:var(--color-gold);">→</span> NOI: o que entra e o que não entra na conta
+              </li>
+            </ul>
+          </article>
+
+        </div>
+
+        <!-- Artigos em destaque -->
+        <h3 class="mb-6" style="font-size:var(--fs-xl);color:var(--color-gray-300);font-weight:var(--fw-medium);">
+          Artigos em destaque
+        </h3>
+        <div class="grid-3">
+
+          <article class="card" style="display:flex;flex-direction:column;">
+            <span class="tag" style="margin-bottom:var(--space-4);align-self:flex-start;">FII</span>
+            <h4 class="card__title" style="font-size:var(--fs-lg);">P/VP abaixo de 1: oportunidade ou armadilha?</h4>
+            <p class="card__body" style="flex:1;">
+              Quando uma cota negocia abaixo do valor patrimonial, pode indicar desconto real
+              — ou esconder vacância elevada e gestão ruim.
+            </p>
+            <p style="margin-top:var(--space-4);font-size:var(--fs-xs);color:var(--color-gray-500);">
+              <time datetime="2025-03">Março 2025</time> · 8 min
+            </p>
+          </article>
+
+          <article class="card" style="display:flex;flex-direction:column;">
+            <span class="tag" style="margin-bottom:var(--space-4);align-self:flex-start;">Logística</span>
+            <h4 class="card__title" style="font-size:var(--fs-lg);">Galpões logísticos: o boom do e-commerce</h4>
+            <p class="card__body" style="flex:1;">
+              O crescimento do comércio eletrônico impulsionou a demanda por galpões
+              last mile e high standard no Brasil.
+            </p>
+            <p style="margin-top:var(--space-4);font-size:var(--fs-xs);color:var(--color-gray-500);">
+              <time datetime="2025-04">Abril 2025</time> · 12 min
+            </p>
+          </article>
+
+          <article class="card" style="display:flex;flex-direction:column;">
+            <span class="tag" style="margin-bottom:var(--space-4);align-self:flex-start;">REIT</span>
+            <h4 class="card__title" style="font-size:var(--fs-lg);">REITs de Data Center: o imóvel do século XXI</h4>
+            <p class="card__body" style="flex:1;">
+              Com a explosão da IA e da nuvem, os data centers viraram infraestrutura
+              crítica. Equinix e Digital Realty lideram o segmento.
+            </p>
+            <p style="margin-top:var(--space-4);font-size:var(--fs-xs);color:var(--color-gray-500);">
+              <time datetime="2025-05">Maio 2025</time> · 10 min
+            </p>
+          </article>
+
+        </div>
+
+        <div style="text-align:center;margin-top:var(--space-10);">
+          <a href="aprenda.html" class="btn btn--outline">Ver página completa de Aprenda →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         #MERCADO — Tabelas comparativas
+         ═══════════════════════════════════════ -->
+    <section id="mercado" class="section" style="background-color:rgba(17,34,64,0.4);">
+      <div class="container">
+
+        <div class="mb-12">
+          <p class="text-gold text-upper mb-4" style="font-size:var(--fs-sm);font-weight:var(--fw-semibold);">
+            Dados e comparativos
+          </p>
+          <h2 class="mb-4">Mercado Imobiliário</h2>
+          <div class="divider"></div>
+          <p style="max-width:640px;font-size:var(--fs-md);">
+            Tabelas comparativas para analisar FIIs, REITs e imóveis físicos lado a lado.
+            Todos os dados têm finalidade educativa.
+          </p>
+        </div>
+
+        <!-- Tabela 1: FII × REIT × Imóvel -->
+        <h3 class="mb-4" style="font-size:var(--fs-xl);">
+          <abbr title="Fundo de Investimento Imobiliário">FII</abbr> ×
+          <abbr title="Real Estate Investment Trust">REIT</abbr> ×
+          Imóvel Físico
+        </h3>
+        <p class="mb-6" style="max-width:640px;font-size:var(--fs-sm);color:var(--color-gray-300);">
+          As três formas de investir em Real Estate têm perfis muito diferentes de liquidez,
+          custo de entrada e tributação.
+        </p>
+
+        <div class="table-wrapper">
+          <table class="table table--striped">
+            <caption>Comparativo de veículos de investimento imobiliário</caption>
+            <thead>
+              <tr>
+                <th scope="col">Característica</th>
+                <th scope="col">FII — Brasil (B3)</th>
+                <th scope="col">REIT — EUA (NYSE)</th>
+                <th scope="col">Imóvel Físico</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Liquidez</th>
+                <td><span class="badge badge--positive">Alta</span> — bolsa diária</td>
+                <td><span class="badge badge--positive">Alta</span> — bolsa diária</td>
+                <td><span class="badge badge--negative">Baixa</span> — meses</td>
+              </tr>
+              <tr>
+                <th scope="row">Aporte mínimo</th>
+                <td>~<data value="10">R$ 10</data></td>
+                <td>~<data value="10">US$ 10</data></td>
+                <td><data value="200000">R$ 200.000+</data></td>
+              </tr>
+              <tr>
+                <th scope="row">Renda</th>
+                <td>Mensal</td>
+                <td>Trimestral</td>
+                <td>Mensal (aluguel)</td>
+              </tr>
+              <tr>
+                <th scope="row">Isenção IR (pessoa física)</th>
+                <td><span class="badge badge--positive">Sim*</span></td>
+                <td><span class="badge badge--negative">Não</span></td>
+                <td><span class="badge badge--negative">Não</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Diversificação</th>
+                <td><span class="badge badge--positive">Alta</span></td>
+                <td><span class="badge badge--positive">Alta</span></td>
+                <td><span class="badge badge--negative">Baixa</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Gestão</th>
+                <td>Profissional</td>
+                <td>Profissional</td>
+                <td>Própria</td>
+              </tr>
+              <tr>
+                <th scope="row">Regulação</th>
+                <td><abbr title="Comissão de Valores Mobiliários">CVM</abbr></td>
+                <td><abbr title="Securities and Exchange Commission">SEC</abbr></td>
+                <td>Contrato bilateral</td>
+              </tr>
+              <tr>
+                <th scope="row">Custo de entrada</th>
+                <td>Baixo</td>
+                <td>Baixo</td>
+                <td><abbr title="Imposto de Transmissão de Bens Imóveis">ITBI</abbr> + escritura + registro</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="4">
+                  * Isenção condicionada: +50 cotistas, cota negociada em bolsa, cotista com menos de 10% das cotas. Lei 11.033/2004.
+                </td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <!-- Tabela 2: Segmentos de FIIs -->
+        <h3 class="mb-4" style="font-size:var(--fs-xl);margin-top:var(--space-12);">Segmentos de FIIs</h3>
+        <p class="mb-6" style="max-width:640px;font-size:var(--fs-sm);color:var(--color-gray-300);">
+          Cada segmento tem perfil distinto de risco, rendimento e correlação com o ciclo econômico.
+          <abbr title="Dividend Yield anualizado">DY</abbr> e
+          <abbr title="Preço sobre Valor Patrimonial">P/VP</abbr> são referências médias de mercado.
+        </p>
+
+        <div class="table-wrapper">
+          <table class="table table--striped">
+            <caption>Segmentos de FIIs — referências médias de mercado 2024–2025</caption>
+            <thead>
+              <tr>
+                <th scope="col">Segmento</th>
+                <th scope="col">Exemplo</th>
+                <th scope="col"><abbr title="Dividend Yield anualizado">DY Médio</abbr></th>
+                <th scope="col"><abbr title="Preço sobre Valor Patrimonial">P/VP</abbr></th>
+                <th scope="col">Vacância</th>
+                <th scope="col">Perfil</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Galpões Logísticos</th>
+                <td>XPLG11</td>
+                <td><data value="9.2">9,2%</data></td>
+                <td><data value="0.95">0,95</data></td>
+                <td>~5%</td>
+                <td><span class="badge badge--positive">Crescimento</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Lajes Corporativas</th>
+                <td>BRCR11</td>
+                <td><data value="7.4">7,4%</data></td>
+                <td><data value="0.88">0,88</data></td>
+                <td>~18%</td>
+                <td><span class="badge badge--neutral">Valor</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Shopping Centers</th>
+                <td>VISC11</td>
+                <td><data value="8.1">8,1%</data></td>
+                <td><data value="0.92">0,92</data></td>
+                <td>~6%</td>
+                <td><span class="badge badge--positive">Renda</span></td>
+              </tr>
+              <tr>
+                <th scope="row">FIIs de Papel (CRI)</th>
+                <td>MXRF11</td>
+                <td><data value="12.3">12,3%</data></td>
+                <td><data value="1.05">1,05</data></td>
+                <td>N/A</td>
+                <td><span class="badge badge--info">Conservador</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Hotéis</th>
+                <td>HTMX11</td>
+                <td><data value="5.2">5,2%</data></td>
+                <td><data value="0.75">0,75</data></td>
+                <td>~15%</td>
+                <td><span class="badge badge--negative">Especulativo</span></td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="6">Dados educativos — DY e P/VP variam diariamente conforme mercado.</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <div style="text-align:center;margin-top:var(--space-8);">
+          <a href="ativos.html" class="btn btn--outline">Ver tabela completa de REITs globais →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         #FERRAMENTAS — Calculadoras
+         ═══════════════════════════════════════ -->
+    <section id="ferramentas" class="section">
+      <div class="container">
+
+        <div class="mb-12">
+          <p class="text-gold text-upper mb-4" style="font-size:var(--fs-sm);font-weight:var(--fw-semibold);">
+            Calcule e decida
+          </p>
+          <h2 class="mb-4">Ferramentas</h2>
+          <div class="divider"></div>
+          <p style="max-width:620px;font-size:var(--fs-md);">
+            Calculadoras práticas para analisar imóveis de renda com critérios objetivos.
+          </p>
+        </div>
+
+        <div style="max-width:860px;margin-inline:auto;">
+
+          <!-- Calculadora 1: Rendimento de Aluguel -->
+          <div class="tool-card">
+            <span class="tag" style="margin-bottom:var(--space-4);display:inline-block;">Imóvel Físico</span>
+            <h3 class="tool-card__title">Rendimento de Aluguel</h3>
+            <p class="tool-card__desc">
+              Descubra o rendimento bruto e líquido de um imóvel para aluguel,
+              descontando <abbr title="Imposto Predial e Territorial Urbano">IPTU</abbr>,
+              condomínio e manutenção.
+            </p>
+            <form id="form-rendimento" novalidate>
+              <fieldset style="border:none;">
+                <legend style="
+                  font-size:var(--fs-xs);font-weight:var(--fw-semibold);
+                  letter-spacing:0.1em;text-transform:uppercase;
+                  color:var(--color-gray-500);margin-bottom:var(--space-4);display:block;
+                ">Dados do imóvel</legend>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="r-preco">Valor do imóvel (R$)</label>
+                    <input type="number" id="r-preco" placeholder="ex.: 500000" min="0" step="1000" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="r-aluguel">Aluguel mensal bruto (R$)</label>
+                    <input type="number" id="r-aluguel" placeholder="ex.: 2500" min="0" step="50" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="r-despesas">Despesas mensais (R$)</label>
+                    <input type="number" id="r-despesas" placeholder="IPTU + cond. + manut." min="0" step="50" />
+                  </div>
+                  <div class="form-group" style="align-self:end;">
+                    <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;">
+                      Calcular
+                    </button>
+                  </div>
+                </div>
+              </fieldset>
+            </form>
+            <div class="result-box" id="result-rendimento" role="region" aria-live="polite">
+              <p class="result-box__title">Resultado</p>
+              <div class="result-item">
+                <span class="result-item__label">Rendimento bruto mensal</span>
+                <output class="result-item__value" id="r-bruto-mes">—</output>
+              </div>
+              <div class="result-item">
+                <span class="result-item__label">Rendimento bruto anual</span>
+                <output class="result-item__value" id="r-bruto-ano">—</output>
+              </div>
+              <div class="result-item">
+                <span class="result-item__label">Rendimento líquido mensal</span>
+                <output class="result-item__value" id="r-liq-mes">—</output>
+              </div>
+              <div class="result-item result-item--highlight">
+                <span class="result-item__label">Rendimento líquido anual</span>
+                <output class="result-item__value" id="r-liq-ano">—</output>
+              </div>
+              <div class="result-item">
+                <span class="result-item__label">Payback estimado</span>
+                <output class="result-item__value" id="r-payback">—</output>
+              </div>
+            </div>
+          </div>
+
+          <!-- Calculadora 2: Cap Rate -->
+          <div class="tool-card">
+            <span class="tag" style="margin-bottom:var(--space-4);display:inline-block;">Análise Profissional</span>
+            <h3 class="tool-card__title">Calculadora de <abbr title="Capitalization Rate">Cap Rate</abbr></h3>
+            <p class="tool-card__desc">
+              Relaciona o <abbr title="Net Operating Income: receita operacional líquida">NOI</abbr>
+              ao valor do imóvel. Métrica padrão de gestores profissionais de Real Estate.
+            </p>
+            <form id="form-caprate" novalidate>
+              <fieldset style="border:none;">
+                <legend style="
+                  font-size:var(--fs-xs);font-weight:var(--fw-semibold);
+                  letter-spacing:0.1em;text-transform:uppercase;
+                  color:var(--color-gray-500);margin-bottom:var(--space-4);display:block;
+                ">Dados operacionais anuais</legend>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="c-receita">Receita bruta anual (R$)</label>
+                    <input type="number" id="c-receita" placeholder="ex.: 36000" min="0" step="1000" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="c-despesas">Despesas operacionais anuais (R$)</label>
+                    <input type="number" id="c-despesas" placeholder="IPTU + seg. + admin." min="0" step="500" />
+                  </div>
+                  <div class="form-group">
+                    <label for="c-valor">Valor de mercado do imóvel (R$)</label>
+                    <input type="number" id="c-valor" placeholder="ex.: 500000" min="0" step="1000" required />
+                  </div>
+                  <div class="form-group" style="align-self:end;">
+                    <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;">
+                      Calcular
+                    </button>
+                  </div>
+                </div>
+              </fieldset>
+            </form>
+            <div class="result-box" id="result-caprate" role="region" aria-live="polite">
+              <p class="result-box__title">Resultado</p>
+              <div class="result-item">
+                <span class="result-item__label"><abbr title="Net Operating Income">NOI</abbr> anual</span>
+                <output class="result-item__value" id="c-noi">—</output>
+              </div>
+              <div class="result-item result-item--highlight">
+                <span class="result-item__label">Cap Rate</span>
+                <output class="result-item__value" id="c-caprate">—</output>
+              </div>
+              <div class="result-item">
+                <span class="result-item__label">Classificação</span>
+                <output class="result-item__value" id="c-class" style="font-size:var(--fs-sm);text-align:right;">—</output>
+              </div>
+            </div>
+          </div>
+
+          <!-- Calculadora 3: Comprar × Alugar -->
+          <div class="tool-card">
+            <span class="tag" style="margin-bottom:var(--space-4);display:inline-block;">Decisão Imobiliária</span>
+            <h3 class="tool-card__title">Comprar × Alugar</h3>
+            <p class="tool-card__desc">
+              Compare o custo total de financiar um imóvel com o de alugar o equivalente
+              pelo mesmo período. Sistema <abbr title="Prestações fixas durante todo o prazo">PRICE</abbr>.
+            </p>
+            <form id="form-cva" novalidate>
+              <fieldset style="border:none;">
+                <legend style="
+                  font-size:var(--fs-xs);font-weight:var(--fw-semibold);
+                  letter-spacing:0.1em;text-transform:uppercase;
+                  color:var(--color-gray-500);margin-bottom:var(--space-4);display:block;
+                ">Dados do financiamento</legend>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="v-preco">Valor do imóvel (R$)</label>
+                    <input type="number" id="v-preco" placeholder="ex.: 500000" min="0" step="1000" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="v-entrada">Valor da entrada (R$)</label>
+                    <input type="number" id="v-entrada" placeholder="ex.: 100000" min="0" step="1000" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="v-taxa">Taxa de juros (% a.a.)</label>
+                    <input type="number" id="v-taxa" placeholder="ex.: 10.5" min="0" max="30" step="0.1" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="v-prazo">Prazo (anos)</label>
+                    <input type="number" id="v-prazo" placeholder="ex.: 30" min="1" max="35" step="1" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="v-aluguel">Aluguel mensal equivalente (R$)</label>
+                    <input type="number" id="v-aluguel" placeholder="ex.: 2200" min="0" step="50" required />
+                  </div>
+                  <div class="form-group" style="align-self:end;">
+                    <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;">
+                      Simular
+                    </button>
+                  </div>
+                </div>
+              </fieldset>
+            </form>
+            <div class="result-box" id="result-cva" role="region" aria-live="polite">
+              <p class="result-box__title">Simulação — sistema Price</p>
+              <div class="result-item">
+                <span class="result-item__label">Parcela mensal</span>
+                <output class="result-item__value" id="v-parcela">—</output>
+              </div>
+              <div class="result-item">
+                <span class="result-item__label">Total pago no financiamento</span>
+                <output class="result-item__value" id="v-total-fin">—</output>
+              </div>
+              <div class="result-item">
+                <span class="result-item__label">Juros totais pagos</span>
+                <output class="result-item__value" id="v-juros-total">—</output>
+              </div>
+              <div class="result-item">
+                <span class="result-item__label">Total em aluguel no mesmo período</span>
+                <output class="result-item__value" id="v-total-aluguel">—</output>
+              </div>
+              <div class="result-item result-item--highlight">
+                <span class="result-item__label">Diferença (comprar − alugar)</span>
+                <output class="result-item__value" id="v-diferenca">—</output>
+              </div>
+            </div>
+          </div>
+
+          <p style="font-size:var(--fs-xs);color:var(--color-gray-500);text-align:center;line-height:var(--lh-relaxed);">
+            Calculadoras com finalidade exclusivamente educativa. Para decisões reais,
+            consulte um <abbr title="Consultor de Valores Mobiliários habilitado pela CVM">consultor financeiro</abbr>.
+          </p>
+
+        </div>
+
+        <div style="text-align:center;margin-top:var(--space-10);">
+          <a href="ferramentas.html" class="btn btn--outline">Abrir página de ferramentas →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         #GLOSSARIO — Termos essenciais
+         ═══════════════════════════════════════ -->
+    <section id="glossario" class="section" style="background-color:rgba(17,34,64,0.4);">
+      <div class="container">
+
+        <div class="mb-12">
+          <p class="text-gold text-upper mb-4" style="font-size:var(--fs-sm);font-weight:var(--fw-semibold);">
+            Termos e conceitos
+          </p>
+          <h2 class="mb-4">Glossário</h2>
+          <div class="divider"></div>
+          <p style="max-width:620px;font-size:var(--fs-md);">
+            Os termos mais importantes do mercado imobiliário — do jargão dos FIIs
+            ao vocabulário dos analistas profissionais.
+          </p>
+        </div>
+
+        <dl style="max-width:860px;" class="glossary-list">
+
+          <div class="glossary-item">
+            <dt><abbr title="Fundo de Investimento Imobiliário" style="text-decoration:none;color:inherit;">FII</abbr></dt>
+            <dd>
+              Fundo de Investimento Imobiliário: veículo regulado pela CVM que reúne recursos
+              para aplicar em ativos imobiliários e distribui ao menos 95% do lucro semestral
+              aos cotistas. Cotas negociadas diariamente na B3.
+            </dd>
+          </div>
+
+          <div class="glossary-item">
+            <dt><abbr title="Real Estate Investment Trust" style="text-decoration:none;color:inherit;">REIT</abbr></dt>
+            <dd>
+              O equivalente americano do FII. Obriga a distribuição de 90% do lucro tributável.
+              Listados na NYSE e NASDAQ, cobrem dezenas de setores: residencial, data centers,
+              saúde, torres de celular e mais.
+            </dd>
+          </div>
+
+          <div class="glossary-item">
+            <dt>Cap Rate <abbr title="Capitalization Rate: taxa de capitalização">↗</abbr></dt>
+            <dd>
+              Taxa de capitalização: razão entre o NOI anual e o valor do imóvel.
+              Fórmula: <strong>Cap Rate = NOI ÷ Valor × 100</strong>.
+              Abaixo de 5% = baixo; de 5–8% = moderado; acima de 8% = alto.
+            </dd>
+          </div>
+
+          <div class="glossary-item">
+            <dt><abbr title="Net Operating Income: receita operacional líquida" style="text-decoration:none;color:inherit;">NOI</abbr></dt>
+            <dd>
+              Lucro operacional do imóvel antes de financiamentos e impostos.
+              Fórmula: <strong>NOI = Receita bruta − Despesas operacionais</strong>.
+              Base para o cálculo do Cap Rate.
+            </dd>
+          </div>
+
+          <div class="glossary-item">
+            <dt><abbr title="Dividend Yield: rendimento sobre o preço" style="text-decoration:none;color:inherit;">DY</abbr> — Dividend Yield</dt>
+            <dd>
+              Proventos dos últimos 12 meses dividido pelo preço atual da cota, em %.
+              Um DY de 9% indica que o fundo distribuiu o equivalente a 9% do valor investido.
+            </dd>
+          </div>
+
+          <div class="glossary-item">
+            <dt><abbr title="Preço sobre Valor Patrimonial" style="text-decoration:none;color:inherit;">P/VP</abbr></dt>
+            <dd>
+              Preço de negociação da cota dividido pelo valor patrimonial por cota.
+              Abaixo de 1 pode indicar desconto — ou problemas de vacância e gestão.
+            </dd>
+          </div>
+
+          <div class="glossary-item">
+            <dt>Vacância</dt>
+            <dd>
+              Percentual da <abbr title="Área Bruta Locável">ABL</abbr> não ocupada por inquilinos.
+              Alta vacância pressiona os proventos de FIIs. Vacância física ≠ vacância financeira.
+            </dd>
+          </div>
+
+          <div class="glossary-item">
+            <dt><abbr title="Loan to Value: relação entre dívida e valor do imóvel" style="text-decoration:none;color:inherit;">LTV</abbr></dt>
+            <dd>
+              Relação entre o saldo devedor de um financiamento e o valor do imóvel.
+              LTV 80% = empréstimo é 80% do valor, entrada de 20%. Quanto menor, menor o risco.
+            </dd>
+          </div>
+
+        </dl>
+
+        <div style="text-align:center;margin-top:var(--space-10);">
+          <a href="glossario.html" class="btn btn--outline">Ver glossário completo (14 termos) →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         #SOBRE — Projeto e equipe
+         ═══════════════════════════════════════ -->
+    <section id="sobre" class="section">
+      <div class="container">
+
+        <div class="mb-12">
+          <p class="text-gold text-upper mb-4" style="font-size:var(--fs-sm);font-weight:var(--fw-semibold);">
+            Projeto Final — Sistemas para Internet
+          </p>
+          <h2 class="mb-4">Sobre o projeto</h2>
+          <div class="divider"></div>
+          <p style="max-width:640px;font-size:var(--fs-md);">
+            PatrimônioGlobal é um site educativo sobre mercado imobiliário desenvolvido
+            como projeto final da disciplina de Front-end.
+          </p>
+        </div>
+
+        <div class="grid-2" style="gap:var(--space-10);align-items:start;margin-bottom:var(--space-12);">
+
+          <div>
+            <h3 class="mb-4" style="font-size:var(--fs-xl);">A missão</h3>
+            <p style="margin-bottom:var(--space-4);">
+              O mercado imobiliário é a maior classe de ativos do mundo, mas o acesso a
+              informação de qualidade em português ainda é escasso para o público jovem.
+              O PatrimônioGlobal preenche essa lacuna com tabelas comparativas, calculadoras
+              funcionais e um glossário acessível.
+            </p>
+            <p>
+              Desenvolvido em parceria conceitual com o curso de
+              <strong>Administração</strong> — demonstrando como a tecnologia pode
+              democratizar o conhecimento financeiro.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="mb-4" style="font-size:var(--fs-xl);">Stack técnica</h3>
+            <div class="stack-grid">
+              <div class="stack-item">
+                <span class="stack-item__icon" aria-hidden="true">🌐</span>
+                <span class="stack-item__name">HTML5</span>
+                <span class="stack-item__desc">Tags semânticas e tabelas acessíveis</span>
+              </div>
+              <div class="stack-item">
+                <span class="stack-item__icon" aria-hidden="true">🎨</span>
+                <span class="stack-item__name">CSS3</span>
+                <span class="stack-item__desc">Grid, Flexbox, Custom Properties</span>
+              </div>
+              <div class="stack-item">
+                <span class="stack-item__icon" aria-hidden="true">⚙️</span>
+                <span class="stack-item__name">JavaScript</span>
+                <span class="stack-item__desc">Calculadoras e menu mobile</span>
+              </div>
+              <div class="stack-item">
+                <span class="stack-item__icon" aria-hidden="true">🔄</span>
+                <span class="stack-item__name">Git</span>
+                <span class="stack-item__desc">Versionamento e GitHub Pages</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Equipe -->
+        <div class="text-center mb-8">
+          <h3 style="font-size:var(--fs-xl);">Desenvolvedor</h3>
+          <div class="divider divider--center"></div>
+        </div>
+
+        <div style="max-width:380px;margin-inline:auto;">
+          <article class="member-card">
+            <figure class="member__photo">
+              <!--
+                Para adicionar sua foto:
+                <img src="assets/img/equipe/anael.jpg"
+                     alt="Foto de Anael D'Castilho"
+                     width="160" height="160" />
+              -->
+              <span class="member__initials" aria-label="Iniciais: AD">AD</span>
+            </figure>
+            <h4 class="member__name">Anael D'Castilho</h4>
+            <p class="member__role">Desenvolvedor Front-end</p>
+            <p class="member__bio">
+              Estudante de <strong>Sistemas para Internet</strong>.
+              Responsável por todo o design, desenvolvimento e deploy do PatrimônioGlobal.
+            </p>
+          </article>
+        </div>
+
+        <div style="text-align:center;margin-top:var(--space-10);">
+          <a href="sobre.html" class="btn btn--outline">Ver página completa Sobre →</a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer class="footer">
+    <div class="container" style="display:flex;flex-direction:column;align-items:center;gap:var(--space-4);">
+      <!-- Links de volta para o topo de cada seção -->
+      <nav aria-label="Mapa do site">
+        <ul style="display:flex;flex-wrap:wrap;justify-content:center;gap:var(--space-4) var(--space-6);">
+          <li><a href="#inicio"      style="font-size:var(--fs-xs);color:var(--color-gray-500);text-transform:uppercase;letter-spacing:.06em;">Início</a></li>
+          <li><a href="#aprenda"     style="font-size:var(--fs-xs);color:var(--color-gray-500);text-transform:uppercase;letter-spacing:.06em;">Aprenda</a></li>
+          <li><a href="#mercado"     style="font-size:var(--fs-xs);color:var(--color-gray-500);text-transform:uppercase;letter-spacing:.06em;">Mercado</a></li>
+          <li><a href="#ferramentas" style="font-size:var(--fs-xs);color:var(--color-gray-500);text-transform:uppercase;letter-spacing:.06em;">Ferramentas</a></li>
+          <li><a href="#glossario"   style="font-size:var(--fs-xs);color:var(--color-gray-500);text-transform:uppercase;letter-spacing:.06em;">Glossário</a></li>
+          <li><a href="#sobre"       style="font-size:var(--fs-xs);color:var(--color-gray-500);text-transform:uppercase;letter-spacing:.06em;">Sobre</a></li>
+        </ul>
+      </nav>
+      <p class="footer__copy">
+        &copy; <span id="year"></span> PatrimônioGlobal. Conteúdo educativo —
+        não constitui recomendação de investimento. Dados com finalidade pedagógica.
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    /* ══════════════════════════════════════════
+       CALCULADORAS
+       ══════════════════════════════════════════ */
+
+    var fmt = function (n) {
+      return n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+    };
+
+    var pct = function (n, d) {
+      d = d === undefined ? 2 : d;
+      return n.toLocaleString('pt-BR', {
+        minimumFractionDigits: d,
+        maximumFractionDigits: d
+      }) + '%';
+    };
+
+    function showResult(id) {
+      document.getElementById(id).classList.add('is-visible');
+    }
+
+    /* ── 1. Rendimento de Aluguel ── */
+    document.getElementById('form-rendimento').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var preco    = parseFloat(document.getElementById('r-preco').value)    || 0;
+      var aluguel  = parseFloat(document.getElementById('r-aluguel').value)  || 0;
+      var despesas = parseFloat(document.getElementById('r-despesas').value) || 0;
+
+      if (preco <= 0 || aluguel <= 0) {
+        alert('Preencha o valor do imóvel e o aluguel mensal.');
+        return;
+      }
+
+      var liqMes       = aluguel - despesas;
+      var brutoMesPct  = (aluguel / preco) * 100;
+      var brutoAnoPct  = brutoMesPct * 12;
+      var liqMesPct    = (liqMes  / preco) * 100;
+      var liqAnoPct    = liqMesPct * 12;
+      var payback      = liqMes > 0 ? (preco / (liqMes * 12)).toFixed(1) : '∞';
+
+      document.getElementById('r-bruto-mes').textContent = pct(brutoMesPct, 3) + ' a.m.';
+      document.getElementById('r-bruto-ano').textContent = pct(brutoAnoPct);
+      document.getElementById('r-liq-mes').textContent   = pct(liqMesPct, 3) + ' a.m.';
+      document.getElementById('r-liq-ano').textContent   = pct(liqAnoPct);
+      document.getElementById('r-payback').textContent   = payback !== '∞' ? payback + ' anos' : '∞';
+      showResult('result-rendimento');
+    });
+
+    /* ── 2. Cap Rate ── */
+    document.getElementById('form-caprate').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var receita  = parseFloat(document.getElementById('c-receita').value)  || 0;
+      var despesas = parseFloat(document.getElementById('c-despesas').value) || 0;
+      var valor    = parseFloat(document.getElementById('c-valor').value)    || 0;
+
+      if (receita <= 0 || valor <= 0) {
+        alert('Preencha a receita bruta e o valor do imóvel.');
+        return;
+      }
+
+      var noi     = receita - despesas;
+      var capRate = (noi / valor) * 100;
+      var cls     = capRate < 5
+        ? '🔴 Baixo (< 5%) — mercado competitivo'
+        : capRate <= 8
+          ? '🟡 Moderado (5–8%) — equilíbrio'
+          : '🟢 Alto (> 8%) — retorno elevado';
+
+      document.getElementById('c-noi').textContent     = fmt(noi);
+      document.getElementById('c-caprate').textContent = pct(capRate);
+      document.getElementById('c-class').textContent   = cls;
+      showResult('result-caprate');
+    });
+
+    /* ── 3. Comprar × Alugar (sistema PRICE) ── */
+    document.getElementById('form-cva').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var preco   = parseFloat(document.getElementById('v-preco').value)   || 0;
+      var entrada = parseFloat(document.getElementById('v-entrada').value) || 0;
+      var taxaAA  = parseFloat(document.getElementById('v-taxa').value)    || 0;
+      var prazo   = parseInt(document.getElementById('v-prazo').value)     || 0;
+      var aluguel = parseFloat(document.getElementById('v-aluguel').value) || 0;
+
+      if (!preco || !entrada || !taxaAA || !prazo || !aluguel) {
+        alert('Preencha todos os campos obrigatórios.');
+        return;
+      }
+
+      var pv = preco - entrada;
+      var n  = prazo * 12;
+      var i  = Math.pow(1 + taxaAA / 100, 1 / 12) - 1;
+      var pmt = i > 0 ? pv * i / (1 - Math.pow(1 + i, -n)) : pv / n;
+
+      var totalFin  = pmt * n;
+      var juros     = totalFin - pv;
+      var totalAlug = aluguel * n;
+      var dif       = totalFin - totalAlug;
+
+      document.getElementById('v-parcela').textContent     = fmt(pmt);
+      document.getElementById('v-total-fin').textContent   = fmt(totalFin);
+      document.getElementById('v-juros-total').textContent = fmt(juros);
+      document.getElementById('v-total-aluguel').textContent = fmt(totalAlug);
+
+      var difEl = document.getElementById('v-diferenca');
+      difEl.textContent = (dif >= 0 ? '+' : '') + fmt(dif);
+      difEl.style.color = dif >= 0 ? 'var(--color-gold)' : '#6ee7a0';
+      showResult('result-cva');
+    });
+
+    /* ══════════════════════════════════════════
+       SCROLL SPY — destaca link ativo no nav
+       ══════════════════════════════════════════ */
+    (function () {
+      var sections = document.querySelectorAll('section[id]');
+      var links    = document.querySelectorAll('.nav__link[href^="#"]');
+
+      if (!sections.length || !links.length || !window.IntersectionObserver) return;
+
+      var spy = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            var target = '#' + entry.target.id;
+            links.forEach(function (link) {
+              link.classList.toggle('nav__link--active', link.getAttribute('href') === target);
+            });
+          }
+        });
+      }, { rootMargin: '-25% 0px -75% 0px', threshold: 0 });
+
+      sections.forEach(function (s) { spy.observe(s); });
+    })();
+  </script>
+
+  <style>
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(6px); }
+    }
+  </style>
+
+</body>
+</html>

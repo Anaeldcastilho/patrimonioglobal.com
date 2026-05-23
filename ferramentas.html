@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ferramentas de Real Estate: calculadora de rendimento de aluguel, cap rate e simulador comprar vs. alugar." />
+  <title>Ferramentas — PatrimônioGlobal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link rel="stylesheet" href="assets/css/reset.css" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/global.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Ir ao conteúdo principal</a>
+
+  <header>
+    <nav class="nav" aria-label="Navegação principal">
+      <div class="container nav__inner">
+        <a href="index.html" class="nav__logo">Patrimônio<span>Global</span></a>
+
+        <button
+          class="nav__toggle"
+          id="nav-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+
+        <ul class="nav__links" id="nav-links" role="list">
+          <li><a href="index.html"       class="nav__link">Início</a></li>
+          <li><a href="aprenda.html"     class="nav__link">Aprenda</a></li>
+          <li><a href="ativos.html"      class="nav__link">Mercado</a></li>
+          <li><a href="ferramentas.html" class="nav__link nav__link--active">Ferramentas</a></li>
+          <li><a href="glossario.html"   class="nav__link">Glossário</a></li>
+          <li><a href="sobre.html"       class="nav__link">Sobre</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" style="padding-top: var(--nav-height);">
+
+    <!-- ── Cabeçalho ── -->
+    <section class="section" style="padding-bottom: var(--space-12);">
+      <div class="container">
+        <p class="text-gold text-upper mb-4" style="font-size: var(--fs-sm); font-weight: var(--fw-semibold);">
+          Calcule e decida
+        </p>
+        <h1 class="mb-4">Ferramentas</h1>
+        <div class="divider"></div>
+        <p style="max-width: 620px; font-size: var(--fs-md);">
+          Calculadoras práticas para analisar imóveis de renda com critérios objetivos.
+          Insira seus dados e veja os números reais antes de tomar qualquer decisão.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container" style="max-width: 860px;">
+
+        <!-- ── Ferramenta 1: Rendimento de Aluguel ── -->
+        <div class="tool-card">
+          <span class="tag" style="margin-bottom: var(--space-4); display: inline-block;">Imóvel Físico</span>
+          <h2 class="tool-card__title">Calculadora de Rendimento de Aluguel</h2>
+          <p class="tool-card__desc">
+            Descubra o rendimento bruto e líquido de um imóvel para aluguel.
+            O rendimento líquido considera <abbr title="Imposto Predial e Territorial Urbano">IPTU</abbr>,
+            condomínio e manutenção. Um imóvel bem avaliado deve superar
+            <data value="0.005">0,5%</data> ao mês líquido para ser competitivo frente à renda fixa.
+          </p>
+
+          <form id="form-rendimento" novalidate>
+            <fieldset style="border: none;">
+              <legend style="
+                font-size: var(--fs-xs);
+                font-weight: var(--fw-semibold);
+                letter-spacing: 0.1em;
+                text-transform: uppercase;
+                color: var(--color-gray-500);
+                margin-bottom: var(--space-4);
+                display: block;
+              ">Dados do imóvel</legend>
+
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="r-preco">Valor do imóvel (R$)</label>
+                  <input
+                    type="number"
+                    id="r-preco"
+                    name="preco"
+                    placeholder="ex.: 500000"
+                    min="0"
+                    step="1000"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="r-aluguel">Aluguel mensal bruto (R$)</label>
+                  <input
+                    type="number"
+                    id="r-aluguel"
+                    name="aluguel"
+                    placeholder="ex.: 2500"
+                    min="0"
+                    step="50"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="r-despesas">Despesas mensais (R$)</label>
+                  <input
+                    type="number"
+                    id="r-despesas"
+                    name="despesas"
+                    placeholder="IPTU + condomínio + manutenção"
+                    min="0"
+                    step="50"
+                  />
+                </div>
+                <div class="form-group" style="align-self: end;">
+                  <button type="submit" class="btn btn--primary" style="width: 100%; justify-content: center;">
+                    Calcular rendimento
+                  </button>
+                </div>
+              </div>
+            </fieldset>
+          </form>
+
+          <div class="result-box" id="result-rendimento" role="region" aria-live="polite">
+            <p class="result-box__title">Resultado</p>
+            <div class="result-item">
+              <span class="result-item__label">Rendimento bruto mensal</span>
+              <output class="result-item__value" id="r-bruto-mes">—</output>
+            </div>
+            <div class="result-item">
+              <span class="result-item__label">Rendimento bruto anual</span>
+              <output class="result-item__value" id="r-bruto-ano">—</output>
+            </div>
+            <div class="result-item">
+              <span class="result-item__label">Rendimento líquido mensal</span>
+              <output class="result-item__value" id="r-liq-mes">—</output>
+            </div>
+            <div class="result-item result-item--highlight">
+              <span class="result-item__label">Rendimento líquido anual</span>
+              <output class="result-item__value" id="r-liq-ano">—</output>
+            </div>
+            <div class="result-item">
+              <span class="result-item__label">Payback estimado (capital recuperado em)</span>
+              <output class="result-item__value" id="r-payback">—</output>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Ferramenta 2: Cap Rate ── -->
+        <div class="tool-card">
+          <span class="tag" style="margin-bottom: var(--space-4); display: inline-block;">Análise Profissional</span>
+          <h2 class="tool-card__title">Calculadora de <abbr title="Capitalization Rate: taxa de capitalização do imóvel">Cap Rate</abbr></h2>
+          <p class="tool-card__desc">
+            O Cap Rate relaciona o
+            <abbr title="Net Operating Income: receita operacional líquida anual, antes de financiamentos e IR">NOI</abbr>
+            ao valor do imóvel — é a métrica padrão usada por gestores profissionais.
+            Um Cap Rate abaixo de <data value="0.05">5%</data> é considerado baixo;
+            acima de <data value="0.08">8%</data>, alto. O contexto da localização e do ciclo de juros sempre importa.
+          </p>
+
+          <form id="form-caprate" novalidate>
+            <fieldset style="border: none;">
+              <legend style="
+                font-size: var(--fs-xs);
+                font-weight: var(--fw-semibold);
+                letter-spacing: 0.1em;
+                text-transform: uppercase;
+                color: var(--color-gray-500);
+                margin-bottom: var(--space-4);
+                display: block;
+              ">Dados operacionais anuais</legend>
+
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="c-receita">Receita bruta anual (R$)</label>
+                  <input
+                    type="number"
+                    id="c-receita"
+                    name="receita"
+                    placeholder="ex.: 36000"
+                    min="0"
+                    step="1000"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="c-despesas">Despesas operacionais anuais (R$)</label>
+                  <input
+                    type="number"
+                    id="c-despesas"
+                    name="despesas"
+                    placeholder="IPTU + seg. + manutenção + admin."
+                    min="0"
+                    step="500"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="c-valor">Valor de mercado do imóvel (R$)</label>
+                  <input
+                    type="number"
+                    id="c-valor"
+                    name="valor"
+                    placeholder="ex.: 500000"
+                    min="0"
+                    step="1000"
+                    required
+                  />
+                </div>
+                <div class="form-group" style="align-self: end;">
+                  <button type="submit" class="btn btn--primary" style="width: 100%; justify-content: center;">
+                    Calcular cap rate
+                  </button>
+                </div>
+              </div>
+            </fieldset>
+          </form>
+
+          <div class="result-box" id="result-caprate" role="region" aria-live="polite">
+            <p class="result-box__title">Resultado</p>
+            <div class="result-item">
+              <span class="result-item__label"><abbr title="Net Operating Income">NOI</abbr> anual</span>
+              <output class="result-item__value" id="c-noi">—</output>
+            </div>
+            <div class="result-item result-item--highlight">
+              <span class="result-item__label">Cap Rate</span>
+              <output class="result-item__value" id="c-caprate">—</output>
+            </div>
+            <div class="result-item">
+              <span class="result-item__label">Classificação</span>
+              <output class="result-item__value" id="c-classificacao">—</output>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Ferramenta 3: Comprar vs. Alugar ── -->
+        <div class="tool-card">
+          <span class="tag" style="margin-bottom: var(--space-4); display: inline-block;">Decisão Imobiliária</span>
+          <h2 class="tool-card__title">Simulador: Comprar × Alugar</h2>
+          <p class="tool-card__desc">
+            Compare o custo total de financiar um imóvel com o custo de alugar
+            o mesmo imóvel pelo mesmo período, considerando a oportunidade de
+            aplicar a entrada em renda fixa. A análise considera o sistema
+            <abbr title="Price: parcelas fixas durante todo o prazo">PRICE</abbr> de amortização.
+          </p>
+
+          <form id="form-cva" novalidate>
+            <fieldset style="border: none;">
+              <legend style="
+                font-size: var(--fs-xs);
+                font-weight: var(--fw-semibold);
+                letter-spacing: 0.1em;
+                text-transform: uppercase;
+                color: var(--color-gray-500);
+                margin-bottom: var(--space-4);
+                display: block;
+              ">Dados do financiamento</legend>
+
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="v-preco">Valor do imóvel (R$)</label>
+                  <input
+                    type="number"
+                    id="v-preco"
+                    name="preco"
+                    placeholder="ex.: 500000"
+                    min="0"
+                    step="1000"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="v-entrada">Valor da entrada (R$)</label>
+                  <input
+                    type="number"
+                    id="v-entrada"
+                    name="entrada"
+                    placeholder="ex.: 100000"
+                    min="0"
+                    step="1000"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="v-taxa">Taxa de juros do financiamento (% a.a.)</label>
+                  <input
+                    type="number"
+                    id="v-taxa"
+                    name="taxa"
+                    placeholder="ex.: 10.5"
+                    min="0"
+                    max="30"
+                    step="0.1"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="v-prazo">Prazo do financiamento (anos)</label>
+                  <input
+                    type="number"
+                    id="v-prazo"
+                    name="prazo"
+                    placeholder="ex.: 30"
+                    min="1"
+                    max="35"
+                    step="1"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="v-aluguel">Aluguel mensal equivalente (R$)</label>
+                  <input
+                    type="number"
+                    id="v-aluguel"
+                    name="aluguel"
+                    placeholder="ex.: 2200"
+                    min="0"
+                    step="50"
+                    required
+                  />
+                </div>
+                <div class="form-group" style="align-self: end;">
+                  <button type="submit" class="btn btn--primary" style="width: 100%; justify-content: center;">
+                    Simular
+                  </button>
+                </div>
+              </div>
+            </fieldset>
+          </form>
+
+          <div class="result-box" id="result-cva" role="region" aria-live="polite">
+            <p class="result-box__title">Simulação — sistema Price</p>
+            <div class="result-item">
+              <span class="result-item__label">Parcela mensal (financiamento)</span>
+              <output class="result-item__value" id="v-parcela">—</output>
+            </div>
+            <div class="result-item">
+              <span class="result-item__label">Total pago no financiamento</span>
+              <output class="result-item__value" id="v-total-fin">—</output>
+            </div>
+            <div class="result-item">
+              <span class="result-item__label">Juros totais pagos</span>
+              <output class="result-item__value" id="v-juros-total">—</output>
+            </div>
+            <div class="result-item">
+              <span class="result-item__label">Total pago em aluguel no mesmo período</span>
+              <output class="result-item__value" id="v-total-aluguel">—</output>
+            </div>
+            <div class="result-item result-item--highlight">
+              <span class="result-item__label">Diferença (financiamento − aluguel)</span>
+              <output class="result-item__value" id="v-diferenca">—</output>
+            </div>
+          </div>
+        </div>
+
+        <!-- Aviso legal -->
+        <p style="
+          font-size: var(--fs-xs);
+          color: var(--color-gray-500);
+          text-align: center;
+          margin-top: var(--space-8);
+          line-height: var(--lh-relaxed);
+        ">
+          As calculadoras acima têm caráter exclusivamente educativo. Não consideram variações de
+          IPCA, valorização do imóvel, vacância, IR sobre aluguel, custos de transação (ITBI,
+          escritura, registro) nem custo de oportunidade completo. Para decisões reais, consulte
+          um <abbr title="Consultor de Valores Mobiliários habilitado pela CVM">consultor financeiro</abbr>.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__copy">
+        &copy; <span id="year"></span> PatrimônioGlobal. Conteúdo educativo —
+        não constitui recomendação de investimento. Dados com finalidade pedagógica.
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    /* ─── Utilitários ─── */
+    const fmt = (n) =>
+      n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+
+    const pct = (n, decimals = 2) =>
+      n.toLocaleString('pt-BR', {
+        minimumFractionDigits: decimals,
+        maximumFractionDigits: decimals,
+      }) + '%';
+
+    function showResult(boxId) {
+      document.getElementById(boxId).classList.add('is-visible');
+    }
+
+    /* ─── Calculadora 1: Rendimento de Aluguel ─── */
+    document.getElementById('form-rendimento').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const preco    = parseFloat(document.getElementById('r-preco').value)    || 0;
+      const aluguel  = parseFloat(document.getElementById('r-aluguel').value)  || 0;
+      const despesas = parseFloat(document.getElementById('r-despesas').value) || 0;
+
+      if (preco <= 0 || aluguel <= 0) {
+        alert('Preencha o valor do imóvel e o aluguel mensal.');
+        return;
+      }
+
+      const liqMes      = aluguel - despesas;
+      const brutoMesPct = (aluguel / preco) * 100;    // rendimento bruto mensal em %
+      const brutoAnoPct = brutoMesPct * 12;           // rendimento bruto anual em %
+      const liqMesPct   = (liqMes  / preco) * 100;   // rendimento líquido mensal em %
+      const liqAnoPct   = liqMesPct * 12;             // rendimento líquido anual em %
+      const payback     = liqMes > 0 ? (preco / (liqMes * 12)).toFixed(1) : '∞';
+
+      document.getElementById('r-bruto-mes').textContent = pct(brutoMesPct, 3) + ' a.m.';
+      document.getElementById('r-bruto-ano').textContent = pct(brutoAnoPct);
+      document.getElementById('r-liq-mes').textContent   = pct(liqMesPct, 3) + ' a.m.';
+      document.getElementById('r-liq-ano').textContent   = pct(liqAnoPct);
+      document.getElementById('r-payback').textContent   = payback !== '∞' ? payback + ' anos' : '∞';
+
+      showResult('result-rendimento');
+    });
+
+    /* ─── Calculadora 2: Cap Rate ─── */
+    document.getElementById('form-caprate').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const receita  = parseFloat(document.getElementById('c-receita').value)  || 0;
+      const despesas = parseFloat(document.getElementById('c-despesas').value) || 0;
+      const valor    = parseFloat(document.getElementById('c-valor').value)    || 0;
+
+      if (receita <= 0 || valor <= 0) {
+        alert('Preencha a receita bruta anual e o valor de mercado do imóvel.');
+        return;
+      }
+
+      const noi      = receita - despesas;
+      const capRate  = (noi / valor) * 100;
+
+      let classificacao;
+      if (capRate < 5)         classificacao = '🔴 Baixo (< 5%) — mercado competitivo ou ativo caro';
+      else if (capRate <= 8)   classificacao = '🟡 Moderado (5–8%) — zona de equilíbrio';
+      else                     classificacao = '🟢 Alto (> 8%) — retorno elevado; avaliar o risco';
+
+      document.getElementById('c-noi').textContent           = fmt(noi);
+      document.getElementById('c-caprate').textContent       = pct(capRate);
+      document.getElementById('c-classificacao').textContent = classificacao;
+
+      showResult('result-caprate');
+    });
+
+    /* ─── Calculadora 3: Comprar vs. Alugar ─── */
+    document.getElementById('form-cva').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const preco   = parseFloat(document.getElementById('v-preco').value)   || 0;
+      const entrada = parseFloat(document.getElementById('v-entrada').value) || 0;
+      const taxaAA  = parseFloat(document.getElementById('v-taxa').value)    || 0;
+      const prazo   = parseInt(document.getElementById('v-prazo').value)     || 0;
+      const aluguel = parseFloat(document.getElementById('v-aluguel').value) || 0;
+
+      if (preco <= 0 || entrada <= 0 || taxaAA <= 0 || prazo <= 0 || aluguel <= 0) {
+        alert('Preencha todos os campos obrigatórios.');
+        return;
+      }
+
+      const pv = preco - entrada;           // valor financiado
+      const n  = prazo * 12;               // meses
+      // Taxa mensal equivalente: (1 + i_aa)^(1/12) - 1
+      const i  = Math.pow(1 + taxaAA / 100, 1 / 12) - 1;
+
+      // Fórmula PRICE: PMT = PV * i / (1 - (1+i)^-n)
+      const pmt        = i > 0 ? pv * i / (1 - Math.pow(1 + i, -n)) : pv / n;
+      const totalFin   = pmt * n;
+      const juros      = totalFin - pv;
+      const totalAlug  = aluguel * n;
+      const diferenca  = totalFin - totalAlug;
+
+      document.getElementById('v-parcela').textContent     = fmt(pmt);
+      document.getElementById('v-total-fin').textContent   = fmt(totalFin);
+      document.getElementById('v-juros-total').textContent = fmt(juros);
+      document.getElementById('v-total-aluguel').textContent = fmt(totalAlug);
+
+      const difEl = document.getElementById('v-diferenca');
+      difEl.textContent = (diferenca >= 0 ? '+' : '') + fmt(diferenca);
+      difEl.style.color = diferenca >= 0
+        ? 'var(--color-gold)'
+        : '#6ee7a0';
+
+      showResult('result-cva');
+    });
+  </script>
+
+</body>
+</html>

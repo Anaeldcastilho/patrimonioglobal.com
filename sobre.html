@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sobre o projeto PatrimônioGlobal — Projeto Final de Sistemas para Internet, equipe e stack técnica." />
+  <title>Sobre — PatrimônioGlobal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link rel="stylesheet" href="assets/css/reset.css" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/global.css" />
+</head>
+<body>
+
+  <!-- Pular para conteúdo (WCAG 2.2 – §2.4.1) -->
+  <a class="skip-link" href="#main">Ir ao conteúdo principal</a>
+
+  <header>
+    <nav class="nav" aria-label="Navegação principal">
+      <div class="container nav__inner">
+        <a href="index.html" class="nav__logo">Patrimônio<span>Global</span></a>
+
+        <!-- Botão hamburguer (visível apenas em mobile) -->
+        <button
+          class="nav__toggle"
+          id="nav-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+
+        <ul class="nav__links" id="nav-links" role="list">
+          <li><a href="index.html"       class="nav__link">Início</a></li>
+          <li><a href="aprenda.html"     class="nav__link">Aprenda</a></li>
+          <li><a href="ativos.html"      class="nav__link">Mercado</a></li>
+          <li><a href="ferramentas.html" class="nav__link">Ferramentas</a></li>
+          <li><a href="glossario.html"   class="nav__link">Glossário</a></li>
+          <li><a href="sobre.html"       class="nav__link nav__link--active">Sobre</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" style="padding-top: var(--nav-height);">
+
+    <!-- ── Cabeçalho ── -->
+    <section class="section" style="padding-bottom: var(--space-12);">
+      <div class="container">
+        <p class="text-gold text-upper mb-4" style="font-size: var(--fs-sm); font-weight: var(--fw-semibold);">
+          Projeto Final — Sistemas para Internet
+        </p>
+        <h1 class="mb-4">Sobre o projeto</h1>
+        <div class="divider"></div>
+        <p style="max-width: 640px; font-size: var(--fs-md);">
+          PatrimônioGlobal é um site educativo sobre mercado imobiliário desenvolvido
+          como projeto final da disciplina de <strong>Front-end</strong>, simulando
+          o atendimento a um cliente real do setor de Finanças e Administração.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── O Projeto ── -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+
+        <div class="grid-2" style="gap: var(--space-10); align-items: start;">
+
+          <!-- Descrição -->
+          <div>
+            <h2 class="mb-6" style="font-size: var(--fs-2xl);">A missão</h2>
+            <p style="margin-bottom: var(--space-4); font-size: var(--fs-md);">
+              O mercado imobiliário é a maior classe de ativos do mundo, mas o acesso
+              a informação de qualidade em português ainda é escasso — especialmente
+              para o público jovem que deseja começar a investir em
+              <abbr title="Fundos de Investimento Imobiliário">FIIs</abbr>,
+              <abbr title="Real Estate Investment Trusts">REITs</abbr> ou imóveis físicos.
+            </p>
+            <p style="margin-bottom: var(--space-4);">
+              O PatrimônioGlobal foi criado para preencher essa lacuna: um portal
+              educativo, com tabelas comparativas de dados reais, calculadoras funcionais
+              e um glossário acessível — tudo com uma interface que transmite a solidez
+              e o prestígio que o tema exige.
+            </p>
+            <p>
+              O projeto foi desenvolvido em parceria conceitual com o
+              <strong>curso de Administração</strong>, servindo como exemplo de como
+              a tecnologia pode democratizar o conhecimento financeiro.
+            </p>
+          </div>
+
+          <!-- Requisitos técnicos cumpridos -->
+          <div>
+            <h2 class="mb-6" style="font-size: var(--fs-2xl);">Requisitos técnicos</h2>
+            <div class="requisitos-list" role="list">
+
+              <div class="requisito-item" role="listitem">
+                <span class="requisito-item__check" aria-hidden="true">✓</span>
+                <p class="requisito-item__text">
+                  <strong>Arquitetura independente</strong>
+                  6 páginas HTML interligadas. Assets (CSS, JS, imagens) todos locais no projeto.
+                </p>
+              </div>
+
+              <div class="requisito-item" role="listitem">
+                <span class="requisito-item__check" aria-hidden="true">✓</span>
+                <p class="requisito-item__text">
+                  <strong>Responsividade Mobile-First</strong>
+                  Layout adaptável com CSS Grid, media queries e menu hamburguer funcional.
+                </p>
+              </div>
+
+              <div class="requisito-item" role="listitem">
+                <span class="requisito-item__check" aria-hidden="true">✓</span>
+                <p class="requisito-item__text">
+                  <strong>Semântica e Acessibilidade (WCAG 2.2)</strong>
+                  HTML semântico, skip link, foco visível, ARIA labels, contraste adequado.
+                </p>
+              </div>
+
+              <div class="requisito-item" role="listitem">
+                <span class="requisito-item__check" aria-hidden="true">✓</span>
+                <p class="requisito-item__text">
+                  <strong>Versionamento e Deploy</strong>
+                  Git para versionamento; publicação via <strong>GitHub Pages</strong>.
+                </p>
+              </div>
+
+              <div class="requisito-item" role="listitem">
+                <span class="requisito-item__check" aria-hidden="true">✓</span>
+                <p class="requisito-item__text">
+                  <strong>Tabelas HTML responsivas</strong>
+                  3 tabelas comparativas com <code style="color: var(--color-gold); font-size: var(--fs-xs);">&lt;caption&gt;</code>,
+                  <code style="color: var(--color-gold); font-size: var(--fs-xs);">scope</code>,
+                  <code style="color: var(--color-gold); font-size: var(--fs-xs);">&lt;tfoot&gt;</code>
+                  e scroll horizontal em telas pequenas.
+                </p>
+              </div>
+
+              <div class="requisito-item" role="listitem">
+                <span class="requisito-item__check" aria-hidden="true">✓</span>
+                <p class="requisito-item__text">
+                  <strong>JavaScript funcional</strong>
+                  3 calculadoras imobiliárias: rendimento de aluguel, cap rate e comprar × alugar.
+                </p>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Equipe ── -->
+    <section class="section" style="background-color: rgba(17, 34, 64, 0.4); padding-block: var(--space-20);">
+      <div class="container">
+
+        <div class="text-center mb-12">
+          <p class="text-gold text-upper mb-4" style="font-size: var(--fs-sm); font-weight: var(--fw-semibold);">
+            Desenvolvedor
+          </p>
+          <h2>Nossa equipe</h2>
+          <div class="divider divider--center"></div>
+        </div>
+
+        <!--
+          ════════════════════════════════════════════════════
+          INSTRUÇÕES: Como adicionar a foto de cada integrante
+          ════════════════════════════════════════════════════
+          1. Coloque o arquivo de foto em: assets/img/equipe/
+          2. Substitua o elemento .member__initials por:
+             <img src="assets/img/equipe/SEU-ARQUIVO.jpg"
+                  alt="Foto de SEU NOME"
+                  width="160" height="160" />
+          3. Formatos aceitos: JPG, PNG ou WebP.
+             Dimensão ideal: 400×400 px (quadrada).
+          ════════════════════════════════════════════════════
+        -->
+
+        <div style="max-width: 400px; margin-inline: auto;">
+          <article class="member-card">
+
+            <figure class="member__photo">
+              <!--
+                SUBSTITUA a linha abaixo pelo <img> quando tiver a foto:
+                <img src="assets/img/equipe/anael.jpg"
+                     alt="Foto de Anael D'Castilho"
+                     width="160" height="160" />
+              -->
+              <span class="member__initials" aria-label="Iniciais: AD">AD</span>
+            </figure>
+
+            <h3 class="member__name">Anael D'Castilho</h3>
+            <p class="member__role">Desenvolvedor Front-end</p>
+            <p class="member__bio">
+              Estudante do curso de <strong>Sistemas para Internet</strong>.
+              Responsável por todo o design, desenvolvimento HTML/CSS/JS,
+              arquitetura de informação e deploy do PatrimônioGlobal.
+            </p>
+
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── Stack Técnica ── -->
+    <section class="section" style="padding-bottom: var(--space-20);">
+      <div class="container">
+
+        <div class="text-center mb-12">
+          <p class="text-gold text-upper mb-4" style="font-size: var(--fs-sm); font-weight: var(--fw-semibold);">
+            Tecnologias utilizadas
+          </p>
+          <h2>Stack técnica</h2>
+          <div class="divider divider--center"></div>
+        </div>
+
+        <div class="stack-grid" role="list">
+
+          <div class="stack-item" role="listitem">
+            <span class="stack-item__icon" aria-hidden="true">🌐</span>
+            <span class="stack-item__name">HTML5</span>
+            <span class="stack-item__desc">
+              Tags semânticas, tabelas acessíveis, formulários nativos
+            </span>
+          </div>
+
+          <div class="stack-item" role="listitem">
+            <span class="stack-item__icon" aria-hidden="true">🎨</span>
+            <span class="stack-item__name">CSS3</span>
+            <span class="stack-item__desc">
+              Custom Properties, Grid, Flexbox, media queries, animações
+            </span>
+          </div>
+
+          <div class="stack-item" role="listitem">
+            <span class="stack-item__icon" aria-hidden="true">⚙️</span>
+            <span class="stack-item__name">JavaScript</span>
+            <span class="stack-item__desc">
+              Calculadoras financeiras, menu mobile, filtro de glossário
+            </span>
+          </div>
+
+          <div class="stack-item" role="listitem">
+            <span class="stack-item__icon" aria-hidden="true">🔄</span>
+            <span class="stack-item__name">Git &amp; GitHub</span>
+            <span class="stack-item__desc">
+              Versionamento e deploy via GitHub Pages
+            </span>
+          </div>
+
+        </div>
+
+        <!-- Nota sobre fontes -->
+        <p style="
+          margin-top: var(--space-10);
+          font-size: var(--fs-xs);
+          color: var(--color-gray-500);
+          text-align: center;
+          line-height: var(--lh-relaxed);
+          max-width: 600px;
+          margin-inline: auto;
+        ">
+          Tipografia: Playfair Display e Source Serif 4 via Google Fonts.
+          Para uso offline completo, os arquivos de fonte podem ser baixados
+          em <em>fonts.google.com</em> e servidos localmente em
+          <code style="font-size: var(--fs-xs); color: var(--color-gold);">assets/fonts/</code>.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ── Informações Acadêmicas ── -->
+    <section class="section" style="
+      background-color: rgba(17, 34, 64, 0.4);
+      padding-block: var(--space-16);
+      border-top: 1px solid rgba(201, 168, 76, 0.1);
+    ">
+      <div class="container">
+        <div class="text-center">
+          <p class="text-gold text-upper mb-4" style="font-size: var(--fs-xs); font-weight: var(--fw-semibold); letter-spacing: 0.1em;">
+            Informações acadêmicas
+          </p>
+
+          <dl style="
+            display: inline-grid;
+            grid-template-columns: auto auto;
+            gap: var(--space-2) var(--space-8);
+            text-align: left;
+            margin-top: var(--space-4);
+          ">
+            <dt style="font-size: var(--fs-xs); color: var(--color-gray-500); text-transform: uppercase; letter-spacing: 0.06em;">Curso</dt>
+            <dd style="font-size: var(--fs-sm); color: var(--color-gray-100);">Sistemas para Internet</dd>
+
+            <dt style="font-size: var(--fs-xs); color: var(--color-gray-500); text-transform: uppercase; letter-spacing: 0.06em;">Disciplina</dt>
+            <dd style="font-size: var(--fs-sm); color: var(--color-gray-100);">Programação para Internet / Front-end</dd>
+
+            <dt style="font-size: var(--fs-xs); color: var(--color-gray-500); text-transform: uppercase; letter-spacing: 0.06em;">Projeto</dt>
+            <dd style="font-size: var(--fs-sm); color: var(--color-gray-100);">PatrimônioGlobal — Real Estate &amp; Educação Financeira</dd>
+
+            <dt style="font-size: var(--fs-xs); color: var(--color-gray-500); text-transform: uppercase; letter-spacing: 0.06em;">Ano</dt>
+            <dd style="font-size: var(--fs-sm); color: var(--color-gray-100);">
+              <time datetime="2025">2025</time> / <time datetime="2026">2026</time>
+            </dd>
+
+            <dt style="font-size: var(--fs-xs); color: var(--color-gray-500); text-transform: uppercase; letter-spacing: 0.06em;">Repositório</dt>
+            <dd style="font-size: var(--fs-sm); color: var(--color-gray-100);">
+              <a href="https://github.com/Anaeldcastilho/patrimonioglobal.com" class="text-gold" target="_blank" rel="noopener noreferrer">
+                github.com/Anaeldcastilho/patrimonioglobal.com
+              </a>
+            </dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__copy">
+        &copy; <span id="year"></span> PatrimônioGlobal. Conteúdo educativo —
+        não constitui recomendação de investimento. Dados com finalidade pedagógica.
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>

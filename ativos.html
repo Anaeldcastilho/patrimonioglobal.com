@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mercado imobiliário em dados: comparativo FII vs REIT vs Imóvel Físico, segmentos de FIIs e principais REITs globais." />
+  <title>Mercado — PatrimônioGlobal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link rel="stylesheet" href="assets/css/reset.css" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/global.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Ir ao conteúdo principal</a>
+
+  <header>
+    <nav class="nav" aria-label="Navegação principal">
+      <div class="container nav__inner">
+        <a href="index.html" class="nav__logo">Patrimônio<span>Global</span></a>
+
+        <button
+          class="nav__toggle"
+          id="nav-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+
+        <ul class="nav__links" id="nav-links" role="list">
+          <li><a href="index.html"       class="nav__link">Início</a></li>
+          <li><a href="aprenda.html"     class="nav__link">Aprenda</a></li>
+          <li><a href="ativos.html"      class="nav__link nav__link--active">Mercado</a></li>
+          <li><a href="ferramentas.html" class="nav__link">Ferramentas</a></li>
+          <li><a href="glossario.html"   class="nav__link">Glossário</a></li>
+          <li><a href="sobre.html"       class="nav__link">Sobre</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" style="padding-top: var(--nav-height);">
+
+    <!-- ── Cabeçalho ── -->
+    <section class="section" style="padding-bottom: var(--space-12);">
+      <div class="container">
+        <p class="text-gold text-upper mb-4" style="font-size: var(--fs-sm); font-weight: var(--fw-semibold);">
+          Dados e comparativos
+        </p>
+        <h1 class="mb-4">Mercado Imobiliário</h1>
+        <div class="divider"></div>
+        <p style="max-width: 640px; font-size: var(--fs-md);">
+          Tabelas comparativas para analisar FIIs, REITs e imóveis físicos lado a lado.
+          Todos os dados têm finalidade educativa e refletem referências médias do mercado.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Tabela 1: FII vs REIT vs Imóvel Físico ── -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+
+        <h2 class="mb-4" style="font-size: var(--fs-2xl);">
+          <abbr title="Fundo de Investimento Imobiliário">FII</abbr> ×
+          <abbr title="Real Estate Investment Trust">REIT</abbr> ×
+          Imóvel Físico
+        </h2>
+        <p class="mb-8" style="max-width: 640px; font-size: var(--fs-sm); color: var(--color-gray-300);">
+          As três principais formas de exposição ao Real Estate têm perfis muito diferentes
+          de liquidez, custo de entrada, tributação e gestão. Compare antes de decidir.
+        </p>
+
+        <div class="table-wrapper">
+          <table class="table table--striped">
+            <caption>Comparativo de veículos de investimento imobiliário</caption>
+            <thead>
+              <tr>
+                <th scope="col">Característica</th>
+                <th scope="col">FII — Brasil (B3)</th>
+                <th scope="col">REIT — EUA (NYSE)</th>
+                <th scope="col">Imóvel Físico</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Liquidez</th>
+                <td><span class="badge badge--positive">Alta</span> — negociado diariamente</td>
+                <td><span class="badge badge--positive">Alta</span> — negociado diariamente</td>
+                <td><span class="badge badge--negative">Baixa</span> — meses para vender</td>
+              </tr>
+              <tr>
+                <th scope="row">Aporte mínimo</th>
+                <td>~<data value="10">R$ 10</data></td>
+                <td>~<data value="10">US$ 10</data></td>
+                <td><data value="200000">R$ 200.000+</data></td>
+              </tr>
+              <tr>
+                <th scope="row">Frequência de renda</th>
+                <td>Mensal</td>
+                <td>Trimestral (maioria)</td>
+                <td>Mensal (aluguel)</td>
+              </tr>
+              <tr>
+                <th scope="row">Isenção de IR para pessoa física</th>
+                <td><span class="badge badge--positive">Sim*</span> — proventos isentos</td>
+                <td><span class="badge badge--negative">Não</span> — tributado na fonte</td>
+                <td><span class="badge badge--negative">Não</span> — IRPF sobre aluguel</td>
+              </tr>
+              <tr>
+                <th scope="row">Diversificação</th>
+                <td><span class="badge badge--positive">Alta</span></td>
+                <td><span class="badge badge--positive">Alta</span></td>
+                <td><span class="badge badge--negative">Baixa</span> — ativo único</td>
+              </tr>
+              <tr>
+                <th scope="row">Gestão do ativo</th>
+                <td>Gestor profissional</td>
+                <td>Gestor profissional</td>
+                <td>Própria ou imobiliária</td>
+              </tr>
+              <tr>
+                <th scope="row">Alavancagem</th>
+                <td><span class="badge badge--neutral">Restrita</span> pela regulação</td>
+                <td><span class="badge badge--neutral">Permitida</span> — uso comum</td>
+                <td>Via financiamento bancário</td>
+              </tr>
+              <tr>
+                <th scope="row">Transparência e regulação</th>
+                <td><abbr title="Comissão de Valores Mobiliários">CVM</abbr> — relatórios mensais</td>
+                <td><abbr title="Securities and Exchange Commission">SEC</abbr> — relatórios trimestrais</td>
+                <td>Baixa — contrato bilateral</td>
+              </tr>
+              <tr>
+                <th scope="row">Custo de transação</th>
+                <td>Taxa de corretagem + emolumentos</td>
+                <td>Corretagem + spread cambial</td>
+                <td>ITBI <data value="0.03">3%</data> + escritura + registro</td>
+              </tr>
+              <tr>
+                <th scope="row">Exposição a crises locais</th>
+                <td><span class="badge badge--neutral">Moderada</span></td>
+                <td><span class="badge badge--neutral">Moderada</span></td>
+                <td><span class="badge badge--negative">Alta</span> — concentrado em localidade</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="4">
+                  * Isenção de IR para FIIs condicionada a: fundo com +50 cotistas, cota negociada exclusivamente em bolsa e cotista com menos de 10% das cotas (Lei 11.033/2004). Dados educativos — consulte um especialista.
+                </td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── Tabela 2: Segmentos de FIIs ── -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+
+        <h2 class="mb-4" style="font-size: var(--fs-2xl);">Segmentos de FIIs</h2>
+        <p class="mb-8" style="max-width: 640px; font-size: var(--fs-sm); color: var(--color-gray-300);">
+          Os FIIs são classificados por tipo de imóvel ou estratégia.
+          Cada segmento tem perfil distinto de risco, rendimento e correlação com o ciclo econômico.
+          <abbr title="Dividend Yield: rendimento anualizado dividido pelo preço da cota">DY</abbr> e
+          <abbr title="Preço sobre Valor Patrimonial">P/VP</abbr> são referências médias de mercado.
+        </p>
+
+        <div class="table-wrapper">
+          <table class="table table--striped">
+            <caption>Segmentos de Fundos de Investimento Imobiliário — referências médias de mercado</caption>
+            <thead>
+              <tr>
+                <th scope="col">Segmento</th>
+                <th scope="col">Exemplo de Ticker</th>
+                <th scope="col"><abbr title="Dividend Yield anualizado médio do segmento">DY Médio</abbr></th>
+                <th scope="col"><abbr title="Preço sobre Valor Patrimonial">P/VP</abbr> Típico</th>
+                <th scope="col">Vacância Média</th>
+                <th scope="col">Perfil</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Galpões Logísticos</th>
+                <td>XPLG11, BRCO11</td>
+                <td><data value="9.2">9,2%</data></td>
+                <td><data value="0.95">0,95</data></td>
+                <td><data value="0.05">~5%</data></td>
+                <td><span class="badge badge--positive">Crescimento</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Lajes Corporativas</th>
+                <td>BRCO11, BRCR11</td>
+                <td><data value="7.4">7,4%</data></td>
+                <td><data value="0.88">0,88</data></td>
+                <td><data value="0.18">~18%</data></td>
+                <td><span class="badge badge--neutral">Valor</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Shopping Centers</th>
+                <td>VISC11, HSML11</td>
+                <td><data value="8.1">8,1%</data></td>
+                <td><data value="0.92">0,92</data></td>
+                <td><data value="0.06">~6%</data></td>
+                <td><span class="badge badge--positive">Renda</span></td>
+              </tr>
+              <tr>
+                <th scope="row">FIIs de Papel (<abbr title="Certificados de Recebíveis Imobiliários">CRI</abbr>)</th>
+                <td>MXRF11, KNCR11</td>
+                <td><data value="12.3">12,3%</data></td>
+                <td><data value="1.05">1,05</data></td>
+                <td>N/A</td>
+                <td><span class="badge badge--info">Conservador</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Residencial</th>
+                <td>HABT11, RBIV11</td>
+                <td><data value="6.8">6,8%</data></td>
+                <td><data value="0.97">0,97</data></td>
+                <td><data value="0.03">~3%</data></td>
+                <td><span class="badge badge--info">Iniciante</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Hotéis</th>
+                <td>HTMX11, HGBS11</td>
+                <td><data value="5.2">5,2%</data></td>
+                <td><data value="0.75">0,75</data></td>
+                <td><data value="0.15">~15%</data></td>
+                <td><span class="badge badge--negative">Especulativo</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Agências Bancárias</th>
+                <td>BBPO11, AGCX11</td>
+                <td><data value="9.8">9,8%</data></td>
+                <td><data value="0.82">0,82</data></td>
+                <td><data value="0.02">~2%</data></td>
+                <td><span class="badge badge--neutral">Renda</span></td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="6">
+                  Dados educativos baseados em médias de mercado de 2024–2025. DY e P/VP variam diariamente.
+                  FIIs de Papel não têm vacância pois investem em títulos de crédito imobiliário, não em imóveis físicos.
+                </td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── Tabela 3: REITs por Setor ── -->
+    <section class="section" style="padding-top: 0; padding-bottom: var(--space-20);">
+      <div class="container">
+
+        <h2 class="mb-4" style="font-size: var(--fs-2xl);">Principais REITs por Setor</h2>
+        <p class="mb-8" style="max-width: 640px; font-size: var(--fs-sm); color: var(--color-gray-300);">
+          Os <abbr title="Real Estate Investment Trusts">REITs</abbr> americanos cobrem dezenas de setores,
+          incluindo segmentos sem equivalente direto no Brasil, como data centers, torres de celular
+          e infraestrutura de saúde. Market cap e DY são referências aproximadas.
+        </p>
+
+        <div class="table-wrapper">
+          <table class="table table--striped">
+            <caption>Seleção de REITs listados na NYSE e NASDAQ por setor</caption>
+            <thead>
+              <tr>
+                <th scope="col">Setor</th>
+                <th scope="col">Empresa (Ticker)</th>
+                <th scope="col"><abbr title="Dividend Yield anualizado aproximado">DY Aprox.</abbr></th>
+                <th scope="col">Market Cap</th>
+                <th scope="col">Destaque</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Industrial / Logístico</th>
+                <td><strong>Prologis</strong> (<abbr title="Ticker na NYSE">PLD</abbr>)</td>
+                <td><data value="2.8">2,8%</data></td>
+                <td>~<data value="110000000000">US$ 110 bi</data></td>
+                <td>Maior REIT do mundo; líder em galpões globais</td>
+              </tr>
+              <tr>
+                <th scope="row">Residencial</th>
+                <td><strong>AvalonBay</strong> (<abbr title="Ticker na NYSE">AVB</abbr>)</td>
+                <td><data value="3.5">3,5%</data></td>
+                <td>~<data value="30000000000">US$ 30 bi</data></td>
+                <td>Apartamentos premium em mercados costeiros dos EUA</td>
+              </tr>
+              <tr>
+                <th scope="row">Varejo (<abbr title="Triple-net lease: inquilino paga IPTU, seguro e manutenção">Net Lease</abbr>)</th>
+                <td><strong>Realty Income</strong> (<abbr title="Ticker na NYSE — conhecido como 'The Monthly Dividend Company'">O</abbr>)</td>
+                <td><data value="5.8">5,8%</data></td>
+                <td>~<data value="42000000000">US$ 42 bi</data></td>
+                <td>Dividendos mensais há +50 anos; centenas de inquilinos</td>
+              </tr>
+              <tr>
+                <th scope="row">Saúde</th>
+                <td><strong>Welltower</strong> (<abbr title="Ticker na NYSE">WELL</abbr>)</td>
+                <td><data value="2.5">2,5%</data></td>
+                <td>~<data value="55000000000">US$ 55 bi</data></td>
+                <td>Centros de saúde para idosos; crescimento demográfico</td>
+              </tr>
+              <tr>
+                <th scope="row">Data Centers</th>
+                <td><strong>Equinix</strong> (<abbr title="Ticker na NASDAQ">EQIX</abbr>)</td>
+                <td><data value="1.8">1,8%</data></td>
+                <td>~<data value="80000000000">US$ 80 bi</data></td>
+                <td>Infraestrutura de nuvem e IA; presença em 70+ países</td>
+              </tr>
+              <tr>
+                <th scope="row">Torres de Celular</th>
+                <td><strong>American Tower</strong> (<abbr title="Ticker na NYSE">AMT</abbr>)</td>
+                <td><data value="3.2">3,2%</data></td>
+                <td>~<data value="88000000000">US$ 88 bi</data></td>
+                <td>+220.000 torres em 25 países; receita contratual de longo prazo</td>
+              </tr>
+              <tr>
+                <th scope="row">Escritórios Classe A</th>
+                <td><strong>Boston Properties</strong> (<abbr title="Ticker na NYSE">BXP</abbr>)</td>
+                <td><data value="5.2">5,2%</data></td>
+                <td>~<data value="12000000000">US$ 12 bi</data></td>
+                <td>Lajes premium em Boston, NYC, SF e Washington D.C.</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="5">
+                  Dados educativos com base em referências de mercado 2024–2025. DY e market cap flutuam conforme preço e resultados.
+                  Investimentos em REITs via conta no exterior estão sujeitos a tributação brasileira. Consulte um profissional.
+                </td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <!-- Nota comparativa -->
+        <div style="
+          padding: var(--space-6);
+          background-color: rgba(201, 168, 76, 0.06);
+          border: 1px solid rgba(201, 168, 76, 0.2);
+          border-radius: var(--radius-md);
+          margin-top: var(--space-4);
+        ">
+          <p style="font-size: var(--fs-sm); color: var(--color-gray-100); line-height: var(--lh-relaxed);">
+            <strong>Por que os REITs têm DY menor que os FIIs?</strong><br />
+            O DY dos REITs americanos parece baixo em comparação com FIIs brasileiros —
+            mas isso reflete a diferença nas taxas de juros. Com o juro básico dos EUA
+            historicamente mais baixo, ativos de renda imobiliária já competem a yields
+            menores. No Brasil, a Selic elevada comprime os múltiplos dos FIIs e eleva
+            o DY exigido pelo mercado. Um DY de <data value="12">12%</data> em FII de papel
+            não é necessariamente superior a um DY de <data value="3">3%</data> de um REIT
+            americano — o ambiente de juros precisa ser contextualizado.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__copy">
+        &copy; <span id="year"></span> PatrimônioGlobal. Conteúdo educativo —
+        não constitui recomendação de investimento. Dados com finalidade pedagógica.
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
