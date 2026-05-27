@@ -63,6 +63,17 @@
           como projeto final da disciplina de <strong>Front-end</strong>, simulando
           o atendimento a um cliente real do setor de Finanças e Administração.
         </p>
+
+        <figure style="margin-top: var(--space-8); border-radius: var(--radius-md); overflow: hidden; border: 1px solid rgba(201, 168, 76, 0.18);">
+          <img
+            src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&h=420&q=80&auto=format&fit=crop"
+            alt="Equipe de estudantes colaborando em torno de mesa com laptops no desenvolvimento do projeto"
+            width="1200"
+            height="420"
+            loading="lazy"
+            style="width: 100%; height: 380px; object-fit: cover; display: block;"
+          />
+        </figure>
       </div>
     </section>
 
@@ -158,54 +169,104 @@
       </div>
     </section>
 
-    <!-- ── Equipe ── -->
-    <section class="section" style="background-color: rgba(17, 34, 64, 0.4); padding-block: var(--space-20);">
+    <!-- ── Sobre a Equipe ── -->
+    <section id="equipe" class="section" style="background-color: rgba(17, 34, 64, 0.4); padding-block: var(--space-20);">
       <div class="container">
 
         <div class="text-center mb-12">
           <p class="text-gold text-upper mb-4" style="font-size: var(--fs-sm); font-weight: var(--fw-semibold);">
-            Desenvolvedor
+            Equipe de Desenvolvimento
           </p>
-          <h2>Nossa equipe</h2>
+          <h2>Nossa Equipe</h2>
           <div class="divider divider--center"></div>
+          <p style="max-width: 560px; margin-inline: auto; font-size: var(--fs-md);">
+            Conheça os estudantes de <strong>Sistemas para Internet</strong> que
+            idealizaram e construíram o PatrimônioGlobal do zero.
+          </p>
         </div>
 
-        <!--
-          ════════════════════════════════════════════════════
-          INSTRUÇÕES: Como adicionar a foto de cada integrante
-          ════════════════════════════════════════════════════
-          1. Coloque o arquivo de foto em: assets/img/equipe/
-          2. Substitua o elemento .member__initials por:
-             <img src="assets/img/equipe/SEU-ARQUIVO.jpg"
-                  alt="Foto de SEU NOME"
-                  width="160" height="160" />
-          3. Formatos aceitos: JPG, PNG ou WebP.
-             Dimensão ideal: 400×400 px (quadrada).
-          ════════════════════════════════════════════════════
-        -->
+        <div class="team-grid">
 
-        <div style="max-width: 400px; margin-inline: auto;">
+          <!-- Anael D'Castilho -->
           <article class="member-card">
-
             <figure class="member__photo">
-              <!--
-                SUBSTITUA a linha abaixo pelo <img> quando tiver a foto:
-                <img src="assets/img/equipe/anael.jpg"
-                     alt="Foto de Anael D'Castilho"
-                     width="160" height="160" />
-              -->
-              <span class="member__initials" aria-label="Iniciais: AD">AD</span>
+              <img src="assets/img/anael.jfif"
+                   alt="Foto de Anael D'Castilho"
+                   width="160" height="160" />
             </figure>
-
             <h3 class="member__name">Anael D'Castilho</h3>
-            <p class="member__role">Desenvolvedor Front-end</p>
+            <p class="member__role">Especialista em Real Estate &amp; Consultor de Conteúdo</p>
             <p class="member__bio">
-              Estudante do curso de <strong>Sistemas para Internet</strong>.
-              Responsável por todo o design, desenvolvimento HTML/CSS/JS,
-              arquitetura de informação e deploy do PatrimônioGlobal.
+              Coordenou a equipe e foi responsável pela arquitetura do projeto,
+              estrutura HTML semântica, integração entre páginas e deploy
+              via GitHub Pages.
             </p>
-
           </article>
+
+          <!-- Danilo -->
+          <article class="member-card">
+            <figure class="member__photo">
+              <img src="assets/img/Danilo.png"
+                   alt="Foto de Danilo"
+                   width="160" height="160" />
+            </figure>
+            <h3 class="member__name">Danilo</h3>
+            <p class="member__role">QA &amp; Pesquisa de Dados</p>
+            <p class="member__bio">
+              Desenvolveu a identidade visual do site, criando o sistema de
+              design com CSS Custom Properties, paleta de cores e componentes
+              responsivos reutilizáveis.
+            </p>
+          </article>
+
+          <!-- Lucas -->
+          <article class="member-card">
+            <figure class="member__photo">
+              <img src="assets/img/Lucas.jpeg"
+                   alt="Foto de Lucas"
+                   width="160" height="160" />
+            </figure>
+            <h3 class="member__name">Lucas</h3>
+            <p class="member__role">Desenvolvedor CSS &amp; HTML</p>
+            <p class="member__bio">
+              Implementou as três calculadoras financeiras interativas,
+              o menu hamburguer mobile e o scroll spy de navegação ativa
+              no cabeçalho.
+            </p>
+          </article>
+
+          <!-- Joaquim -->
+          <article class="member-card">
+            <figure class="member__photo">
+              <img src="assets/img/Joaquim.jpeg"
+                   alt="Foto de Joaquim"
+                   width="160" height="160" />
+            </figure>
+            <h3 class="member__name">Joaquim</h3>
+            <p class="member__role">Produtor de Conteúdo</p>
+            <p class="member__bio">
+              Elaborou os artigos educativos, o glossário de termos imobiliários
+              e fez a curadoria dos dados das tabelas comparativas de
+              FIIs e REITs.
+            </p>
+          </article>
+
+          <!-- Carlos Miram -->
+          <article class="member-card">
+            <figure class="member__photo">
+              <img src="assets/img/carlosmiram.jpeg"
+                   alt="Foto de Carlos Miram"
+                   width="160" height="160" />
+            </figure>
+            <h3 class="member__name">Carlos Miram</h3>
+            <p class="member__role">Designer UI/UX</p>
+            <p class="member__bio">
+              Realizou a pesquisa de mercado, validação dos dados financeiros,
+              testes de usabilidade e revisão de acessibilidade em todas
+              as páginas do site.
+            </p>
+          </article>
+
         </div>
 
       </div>

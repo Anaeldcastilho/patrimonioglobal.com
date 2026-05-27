@@ -1172,3 +1172,50 @@ body.is-leaving {
   .stack-grid { grid-template-columns: repeat(2, 1fr); }
   .member__photo { width: 120px; height: 120px; }
 }
+
+/* ─── Seção Sobre a Equipe — team grid responsivo ─── */
+
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-6);
+  justify-content: center;
+}
+
+.team-grid .member-card {
+  flex: 0 0 280px;
+  transition: border-color var(--transition-base),
+              box-shadow var(--transition-base),
+              transform var(--transition-base);
+}
+
+.team-grid .member-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(201, 168, 76, 0.55);
+  box-shadow: 0 18px 52px rgba(201, 168, 76, 0.20);
+}
+
+/* Foto com zoom suave no hover */
+.team-grid .member__photo {
+  transition: border-color var(--transition-base),
+              transform var(--transition-slow);
+}
+
+.team-grid .member-card:hover .member__photo {
+  border-color: var(--color-gold);
+  transform: scale(1.06);
+}
+
+/* Tablet: 2 colunas */
+@media (max-width: 960px) {
+  .team-grid .member-card {
+    flex: 0 0 calc(50% - var(--space-3));
+  }
+}
+
+/* Mobile: 1 coluna */
+@media (max-width: 520px) {
+  .team-grid .member-card {
+    flex: 0 0 min(100%, 360px);
+  }
+}
